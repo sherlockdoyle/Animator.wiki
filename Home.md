@@ -50,7 +50,11 @@ scene.add(am.Circle(100))
 scene.play_frames()
 ```
 
-There are more examples in the [`examples`](/examples) directory.
+**Output**
+
+![A yellow circle with blue stroke on a black background.](assets/Home-4b6d1926.png)
+
+There are more examples in the [`examples`](https://github.com/sherlockdoyle/Animator/blob/main/examples) directory. Start with the [`Scene`](Scene) next.
 
 ## Testing
 
